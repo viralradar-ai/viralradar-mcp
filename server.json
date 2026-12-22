@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.viralradar-ai/viralradar-mcp",
+  "title": "ViralRadar MCP",
+  "description": "Spy viral Shorts/TikTok/Reels outliers, extract transcripts, and mine 3-second hook templates.",
+  "repository": {
+    "url": "https://github.com/viralradar-ai/viralradar-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "viralradar-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "VIRALRADAR_API_KEY",
+          "description": "Your ViralRadar API Key (claim 30 free credits at https://viralradar-cloud-api.viralradar-cloud-api.workers.dev)",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
