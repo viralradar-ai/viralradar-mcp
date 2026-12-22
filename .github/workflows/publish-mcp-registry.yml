@@ -2,9 +2,13 @@ name: Publish to Official MCP Registry
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'server.json'
 
 permissions:
   id-token: write
+  packages: write
   contents: read
 
 jobs:
@@ -12,11 +16,22 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Install mcp-publisher
+
+      - name: Log in to GitHub Container Registry (GHCR)
+        run: echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u "${{ github.actor }}" --password-stdin
+
+      - name: Build and push OCI MCP image to GHCR
         run: |
-          curl -L "https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz" | tar xz
+          docker build -t ghcr.io/viralradar-ai/viralradar-mcp:0.1.0 -t ghcr.io/viralradar-ai/viralradar-mcp:latest .
+          docker push ghcr.io/viralradar-ai/viralradar-mcp:0.1.0
+          docker push ghcr.io/viralradar-ai/viralradar-mcp:latest
+
+      - name: Install official mcp-publisher CLI
+        run: |
+          curl -sSL "https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz" | tar xz
           sudo mv mcp-publisher /usr/local/bin/
-      - name: Validate & Publish to registry.modelcontextprotocol.io
+
+      - name: Validate & Publish to Official MCP Registry
         run: |
           mcp-publisher validate
           mcp-publisher login github-oidc

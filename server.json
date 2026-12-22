@@ -10,9 +10,8 @@
   "version": "0.1.0",
   "packages": [
     {
-      "registryType": "npm",
-      "identifier": "viralradar-mcp",
-      "version": "0.1.0",
+      "registryType": "oci",
+      "identifier": "ghcr.io/viralradar-ai/viralradar-mcp:0.1.0",
       "transport": {
         "type": "stdio"
       },
