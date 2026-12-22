@@ -1,0 +1,46 @@
+﻿{
+    "name":  "viralradar-mcp",
+    "version":  "0.1.0",
+    "description":  "MCP Server, CLI \u0026 Agent Skill for spying viral TikTok/Shorts/Reels outliers, extracting clean transcripts, and mining 3-second hooks.",
+    "license":  "MIT",
+    "type":  "module",
+    "bin":  {
+                "viralradar-mcp":  "./dist/index.js",
+                "viralradar":  "./dist/index.js"
+            },
+    "files":  [
+                  "dist",
+                  "skill",
+                  "README.md"
+              ],
+    "scripts":  {
+                    "build":  "tsc -p tsconfig.json",
+                    "dev":  "tsx src/index.ts"
+                },
+    "keywords":  [
+                     "mcp",
+                     "model-context-protocol",
+                     "agent-skill",
+                     "youtube-shorts",
+                     "tiktok",
+                     "reels",
+                     "viral-hooks",
+                     "competitor-spy",
+                     "claude-code",
+                     "cursor"
+                 ],
+    "dependencies":  {
+                         "@modelcontextprotocol/sdk":  "^1.6.0",
+                         "zod":  "^3.24.2"
+                     },
+    "devDependencies":  {
+                            "@types/node":  "^22.13.0",
+                            "tsx":  "^4.19.2",
+                            "typescript":  "^5.7.3"
+                        },
+    "repository":  {
+                       "type":  "git",
+                       "url":  "https://github.com/viralradar-ai/viralradar-mcp.git"
+                   },
+    "homepage":  "https://github.com/viralradar-ai/viralradar-mcp#readme"
+}

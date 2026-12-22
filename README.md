@@ -1,0 +1,93 @@
+# 🎯 ViralRadar MCP (`viralradar-mcp`)
+
+> **Give Claude Code, Cursor, Windsurf & Antigravity real-time Viral Video Intelligence.**  
+> Spy competitor channel outliers (YouTube Shorts, TikTok, Instagram Reels), extract clean 3-second spoken hooks & full transcripts, and generate brand-safe hook templates — **zero local proxies, zero Playwright RAM bloat, zero anti-bot headaches.**
+
+[![npm version](https://img.shields.io/npm/v/viralradar-mcp.svg)](https://www.npmjs.com/package/viralradar-mcp)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+[![MCP Compatible](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-blue)](https://modelcontextprotocol.io)
+
+---
+
+## ⚡ Quick Start (30 Seconds — 30 Free Credits Included)
+
+### Step 1: Claim your free API key (30 Free Credits)
+Get an instant key on the web at **[https://viralradar-cloud-api.viralradar-cloud-api.workers.dev](https://viralradar-cloud-api.viralradar-cloud-api.workers.dev)** or in 1 terminal command:
+```bash
+npx -y viralradar-mcp auth you@domain.com
+```
+*(Automatically generates `vr_live_...` with **30 free credits** and saves it to `~/.viralradar/config.json` — no credit card required).*
+
+### Step 2: Add to Claude Desktop / Cursor / Antigravity / Windsurf
+Add this to your MCP configuration (`mcp_config.json` / `.cursor/mcp.json` / `claude_desktop_config.json`):
+
+```json
+{
+  "mcpServers": {
+    "viralradar": {
+      "command": "npx",
+      "args": ["-y", "viralradar-mcp"],
+      "env": {
+        "VIRALRADAR_API_KEY": "vr_live_your_key_here"
+      }
+    }
+  }
+}
+```
+
+### Optional: Install as an Agent Skill (`SKILL.md`)
+Copy [`skill/SKILL.md`](./skill/SKILL.md) into `.agents/skills/viralradar/SKILL.md` (or `.claude/skills/viralradar/SKILL.md`) so your coding/content agent automatically knows how to run outlier research workflows.
+
+---
+
+## 🛠️ Included MCP Tools
+
+| Tool | Cost | What it does |
+| :--- | :---: | :--- |
+| `spy_channel_outliers` | **3 cr** | Scans recent Shorts/Videos/Reels on a channel, computes baseline **median & P90 views**, ranks breakout **Outliers** (e.g. `6.4x` median), and separates **factual observations** from **strategic hypotheses**. |
+| `get_video_transcript` | **1 cr** | Extracts clean timestamped captions, exact **first-3-seconds spoken hook**, first-10-seconds setup, and word count. |
+| `extract_hook_patterns` | **2 cr** | Mines top outlier openings, classifies psychological mechanisms (`CONTRARIAN_SHOCK`, `CURIOSITY_GAP`, `NUMBERED_PROOF`, `TIME_COMPRESSION`, `PAIN_CALLOUT`, `DIRECT_CHALLENGE`), and outputs sanitized `{product}` / `{pain}` templates. |
+| `check_credit_balance` | **0 cr** | Displays remaining credits, recent usage ledger, and instant top-up links. |
+
+---
+
+## 💻 Standalone CLI Usage
+
+Prefer the terminal or shell scripts? `viralradar-mcp` doubles as a fast CLI:
+
+```bash
+# Scan a YouTube Shorts channel for viral outliers
+npx viralradar-mcp spy @mkbhd
+
+# Scan long-form videos instead of Shorts
+npx viralradar-mcp spy @veritasium --videos
+
+# Extract exact 3-second hook + full transcript
+npx viralradar-mcp transcript https://www.youtube.com/shorts/VIDEO_ID
+
+# Mine reusable hook templates from a competitor channel
+npx viralradar-mcp hooks @cleoabram
+
+# Check credit balance & top-up links
+npx viralradar-mcp credits
+```
+
+---
+
+## 💬 Example Prompts for Your AI Agent
+
+- *"Use ViralRadar to spy `@cleoabram` Shorts, find every outlier above 2.5x median views, and tell me what patterns they share."*
+- *"Extract the transcript and 3-second hook mechanisms from `@mkbhd`'s top 3 outlier Shorts, then write 5 script hooks for my AI SaaS product."*
+- *"Compare the outlier distribution of `@fireship` vs `@theprimeagen` and build a 7-day Shorts calendar based on their winning hooks."*
+
+---
+
+## 💳 Credit Pricing (Pay-As-You-Go, Never Expires)
+
+- **Free Trial:** `30 credits` (\$0 — instant via CLI)
+- **Starter Pack:** `500 credits` (\$12 — ~166 channel scans or 500 transcripts)
+- **Growth Pack:** `2,500 credits` (\$39 — 35% discount for agencies & heavy automation)
+
+## License
+
+MIT © ViralRadar Contributors
