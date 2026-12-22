@@ -3,18 +3,19 @@
 > **Give Claude Code, Cursor, Windsurf & Antigravity real-time Viral Video Intelligence.**  
 > Spy competitor channel outliers (YouTube Shorts, TikTok, Instagram Reels), extract clean 3-second spoken hooks & full transcripts, and generate brand-safe hook templates — **zero local proxies, zero Playwright RAM bloat, zero anti-bot headaches.**
 
-[![npm version](https://img.shields.io/npm/v/viralradar-mcp.svg)](https://www.npmjs.com/package/viralradar-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 [![MCP Compatible](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-blue)](https://modelcontextprotocol.io)
+[![Live API](https://img.shields.io/badge/Cloud%20API-Online%2024%2F7-brightgreen)](https://viralradar-cloud-api.viralradar-cloud-api.workers.dev)
 
 ---
 
 ## ⚡ Quick Start (30 Seconds — 30 Free Credits Included)
 
 ### Step 1: Claim your free API key (30 Free Credits)
-Get an instant key on the web at **[https://viralradar-cloud-api.viralradar-cloud-api.workers.dev](https://viralradar-cloud-api.viralradar-cloud-api.workers.dev)** or in 1 terminal command:
+Get an instant key on the web at **[viralradar-cloud-api.viralradar-cloud-api.workers.dev](https://viralradar-cloud-api.viralradar-cloud-api.workers.dev)** or in 1 terminal command:
+
 ```bash
-npx -y viralradar-mcp auth you@domain.com
+npx -y github:viralradar-ai/viralradar-mcp auth you@domain.com
 ```
 *(Automatically generates `vr_live_...` with **30 free credits** and saves it to `~/.viralradar/config.json` — no credit card required).*
 
@@ -26,7 +27,7 @@ Add this to your MCP configuration (`mcp_config.json` / `.cursor/mcp.json` / `cl
   "mcpServers": {
     "viralradar": {
       "command": "npx",
-      "args": ["-y", "viralradar-mcp"],
+      "args": ["-y", "github:viralradar-ai/viralradar-mcp"],
       "env": {
         "VIRALRADAR_API_KEY": "vr_live_your_key_here"
       }
@@ -57,19 +58,19 @@ Prefer the terminal or shell scripts? `viralradar-mcp` doubles as a fast CLI:
 
 ```bash
 # Scan a YouTube Shorts channel for viral outliers
-npx viralradar-mcp spy @mkbhd
+npx -y github:viralradar-ai/viralradar-mcp spy @mkbhd
 
 # Scan long-form videos instead of Shorts
-npx viralradar-mcp spy @veritasium --videos
+npx -y github:viralradar-ai/viralradar-mcp spy @veritasium --videos
 
 # Extract exact 3-second hook + full transcript
-npx viralradar-mcp transcript https://www.youtube.com/shorts/VIDEO_ID
+npx -y github:viralradar-ai/viralradar-mcp transcript https://www.youtube.com/shorts/VIDEO_ID
 
 # Mine reusable hook templates from a competitor channel
-npx viralradar-mcp hooks @cleoabram
+npx -y github:viralradar-ai/viralradar-mcp hooks @cleoabram
 
 # Check credit balance & top-up links
-npx viralradar-mcp credits
+npx -y github:viralradar-ai/viralradar-mcp credits
 ```
 
 ---
@@ -84,10 +85,10 @@ npx viralradar-mcp credits
 
 ## 💳 Credit Pricing (Pay-As-You-Go, Never Expires)
 
-- **Free Trial:** `30 credits` (\$0 — instant via CLI)
+- **Free Trial:** `30 credits` (\$0 — instant via CLI or [Web Portal](https://viralradar-cloud-api.viralradar-cloud-api.workers.dev))
 - **Starter Pack:** `500 credits` (\$12 — ~166 channel scans or 500 transcripts)
 - **Growth Pack:** `2,500 credits` (\$39 — 35% discount for agencies & heavy automation)
 
 ## License
 
-MIT © ViralRadar Contributors
+MIT © [ViralRadar AI](https://github.com/viralradar-ai)

@@ -1,0 +1,18 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required: []
+    properties:
+      viralradarApiKey:
+        type: string
+        title: ViralRadar API Key
+        description: Your ViralRadar API key (vr_live_...). Claim 30 free credits instantly at https://viralradar-cloud-api.viralradar-cloud-api.workers.dev
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['dist/index.js'],
+      env: config.viralradarApiKey ? { VIRALRADAR_API_KEY: config.viralradarApiKey } : {}
+    })
+  exampleConfig:
+    viralradarApiKey: vr_live_example_30_free_credits
