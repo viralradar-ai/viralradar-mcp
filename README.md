@@ -6,6 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 [![MCP Compatible](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-blue)](https://modelcontextprotocol.io)
 [![Live API](https://img.shields.io/badge/Cloud%20API-Online%2024%2F7-brightgreen)](https://viralradar-cloud-api.viralradar-cloud-api.workers.dev)
+[![viralradar-ai/viralradar-mcp MCP server](https://glama.ai/mcp/servers/viralradar-ai/viralradar-mcp/badges/score.svg)](https://glama.ai/mcp/servers/viralradar-ai/viralradar-mcp)
 
 ---
 
@@ -80,6 +81,18 @@ npx -y github:viralradar-ai/viralradar-mcp credits
 - *"Use ViralRadar to spy `@cleoabram` Shorts, find every outlier above 2.5x median views, and tell me what patterns they share."*
 - *"Extract the transcript and 3-second hook mechanisms from `@mkbhd`'s top 3 outlier Shorts, then write 5 script hooks for my AI SaaS product."*
 - *"Compare the outlier distribution of `@fireship` vs `@theprimeagen` and build a 7-day Shorts calendar based on their winning hooks."*
+
+---
+
+## 🔍 Glama MCP Directory & Online Inspector
+
+You can inspect and test **ViralRadar MCP** directly on **[Glama (`glama.ai/mcp/servers/viralradar-ai/viralradar-mcp`)](https://glama.ai/mcp/servers/viralradar-ai/viralradar-mcp)** before installing it locally:
+- Browse all 4 registered MCP tool schemas and check the server's security & quality score.
+- Test the server online in your browser using the **[Glama MCP Inspector](https://glama.ai/mcp/inspector)**.
+
+<a href="https://glama.ai/mcp/servers/viralradar-ai/viralradar-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/viralradar-ai/viralradar-mcp/badges/card.svg" alt="ViralRadar MCP server" />
+</a>
 
 ---
 
