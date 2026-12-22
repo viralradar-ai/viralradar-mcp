@@ -1,5 +1,5 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.viralradar-ai/viralradar-mcp",
   "title": "ViralRadar MCP",
   "description": "Spy viral Shorts/TikTok/Reels outliers, extract transcripts, and mine 3-second hook templates.",
