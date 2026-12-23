@@ -102,6 +102,12 @@ You can inspect and test **ViralRadar MCP** directly on **[Glama (`glama.ai/mcp/
 - **Starter Pack:** `500 credits` (\$12 — ~166 channel scans or 500 transcripts)
 - **Growth Pack:** `2,500 credits` (\$39 — 35% discount for agencies & heavy automation)
 
+---
+
+## 🧰 More MCP Tools by ViralRadar AI
+
+- **[SiteIntel MCP (`siteintel-mcp`)](https://github.com/viralradar-ai/siteintel-mcp)** — Give Claude & Cursor clean webpage-to-Markdown reading, 55+ tech-stack detection, DNS/Email (MX/SPF/DMARC) X-Ray, SEO/Security auditing & B2B lead/sitemap extraction (**20 free credits, then \$1.50 for 200 credits — never expires**).
+
 ## License
 
 MIT © [ViralRadar AI](https://github.com/viralradar-ai)
